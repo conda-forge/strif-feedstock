@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: strif
-  version: "3.1.0"
+  version: "3.2.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/strif-${{ version }}.tar.gz
-  sha256: 6ea9f62d5d19013db170a7efab20b1b08153604acc94bc9d64bc18543d96c3ad
+  sha256: 1c3c0e237650310b0009f223d3dc0e27043872fc27693a0c54ef809c4e9e7afe
 
 build:
   number: 0
